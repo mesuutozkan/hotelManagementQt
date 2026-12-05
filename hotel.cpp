@@ -55,5 +55,6 @@ Room *Hotel :: findRoom(int _roomNumber)
 
 Hotel :: ~Hotel()
 {
-    delete instance;
+    instance = nullptr;
+
 }
